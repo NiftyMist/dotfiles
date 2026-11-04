@@ -1,5 +1,19 @@
 require("vim-options")
 
+-- Keep compiled parsers in sync with Tree-sitter plugin updates.
+vim.api.nvim_create_autocmd("PackChanged", {
+  group = vim.api.nvim_create_augroup("TreesitterUpdates", { clear = true }),
+  callback = function(ev)
+    if ev.data.spec.name == "nvim-treesitter"
+        and ev.data.kind == "update" then
+      if not ev.data.active then
+        vim.cmd.packadd("nvim-treesitter")
+      end
+      vim.cmd("TSUpdate")
+    end
+  end,
+})
+
 -- Plugins
 vim.pack.add({
   "https://github.com/nvim-lua/plenary.nvim",
