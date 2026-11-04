@@ -6,4 +6,4 @@
 .config/wireshark
 .config/tmux/plugins/catppuccin
 Brewfile.bak
-
+nvim.log
