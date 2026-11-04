@@ -18,7 +18,9 @@ vim.pack.add({
   "https://github.com/mfussenegger/nvim-ansible",
   "https://github.com/williamboman/mason.nvim",
   "https://github.com/startup-nvim/startup.nvim",
-  "https://github.com/tmux-plugins/vim-tmux"
+  "https://github.com/tmux-plugins/vim-tmux",
+  "https://github.com/rachartier/tiny-cmdline.nvim",
+  "https://github.com/kdheepak/lazygit.nvim"
 })
 -- Colorscheme
 vim.cmd.colorscheme("catppuccin-mocha")
@@ -89,3 +91,6 @@ vim.api.nvim_create_autocmd("FileType", {
 local builtin = require("telescope.builtin")
 vim.keymap.set("n", "<C-p>", builtin.find_files, {})
 vim.keymap.set("n", "<leader>fg", builtin.live_grep, {})
+
+require('vim._core.ui2').enable({})
+
