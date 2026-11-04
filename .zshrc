@@ -89,3 +89,5 @@ eval "$(starship init zsh)"
 # include my bash libraries
 source ~/dotfiles/lib/functions.sh
 export PATH="$HOME/.local/bin:$PATH"
+
+alias ls='eza --group-directories-first --icons=auto --color=auto'
