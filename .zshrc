@@ -93,3 +93,5 @@ export PATH="$HOME/.local/bin:$PATH"
 alias ls='eza --group-directories-first --icons=auto --color=auto'
 export EZA_CONFIG_DIR="$HOME/.config/eza"
 unset LS_COLORS EZA_COLORS EXA_COLORS
+
+alias gl='git log --pretty=format:"%C(auto)%h %cd %s [%cn]" --date=short'
